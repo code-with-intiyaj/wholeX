@@ -1,0 +1,6 @@
+{
+  "name": "wholeX",
+  "description": "Minimalist dark-theme Tic-Tac-Toe game with smooth animations, computer AI, and local player vs player modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
